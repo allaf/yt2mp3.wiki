@@ -1,1 +1,4 @@
-Welcome to the yt2mp3 wiki!
+- remove vimeo
+- correct label "close tab"
+- add time parameter 
+- add option for "auto click and download"
